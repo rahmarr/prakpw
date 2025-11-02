@@ -1,0 +1,57 @@
+/* Gaya umum halaman */
+body {
+    background-color: #ffe6f2; /* pink muda */
+    color: #4a004a;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0 10%;
+}
+
+/* Judul dan subjudul */
+h1, h2, h3, h4 {
+    color: #d63384; /* pink tua */
+    text-align: center;
+}
+
+hr {
+    border: 1px solid #ff80bf;
+    width: 80%;
+}
+
+/* Gaya untuk paragraf */
+p {
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Tabel pendidikan */
+table {
+    border-collapse: collapse;
+    background-color: #fff0f5;
+}
+
+th {
+    background-color: #ffb6c1;
+    color: #4a004a;
+}
+
+td {
+    color: #660033;
+}
+
+/* Daftar (list) */
+ul li {
+    margin-bottom: 5px;
+}
+
+/* Gaya gambar */
+.image-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+img {
+    border-radius: 15px;
+    border: 3px solid #ff80bf;
+    box-shadow: 0px 4px 10px rgba(255, 128, 191, 0.5);
+}
